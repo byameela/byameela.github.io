@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>By Ameela · احجزي موعدج</title>
-<meta name="theme-color" content="#3B2F29">
+<meta name="theme-color" content="#EADDCB">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,22 +27,22 @@ button,input{font:inherit;color:inherit}
 .ribbon{background:#F3E6C9;color:#6B4E16;font-size:12.5px;text-align:center;padding:7px max(16px,env(safe-area-inset-left,0px));line-height:1.45}
 .ribbon[hidden]{display:none}
 
-.hero{background:linear-gradient(160deg,var(--deep) 0%,#2a211d 100%);color:#F7EFE8;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.hero{background:linear-gradient(160deg,#EADDCB 0%,#DDCBB3 100%);color:var(--ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
 .hero .wrap{padding-block:18px 30px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mark{display:flex;align-items:center;gap:12px}
-.logo{width:46px;height:46px;border-radius:50%;background:#F7EFE8;color:var(--deep);display:grid;place-items:center;font:600 22px var(--en-d);overflow:hidden;flex:0 0 auto}
+.logo{width:54px;height:54px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 1px var(--line);color:var(--deep);display:grid;place-items:center;font:600 22px var(--en-d);overflow:hidden;flex:0 0 auto}
 .logo img{width:100%;height:100%;object-fit:cover}
 .brand{font:600 21px/1.1 var(--ar-d)}
-.brand small{display:block;font:500 11.5px/1.4 var(--en-b);letter-spacing:.18em;text-transform:uppercase;color:#D9C6B5;margin-top:3px}
+.brand small{display:block;font:500 11.5px/1.4 var(--en-b);letter-spacing:.18em;text-transform:uppercase;color:#7A6A58;margin-top:3px}
 [lang=en] .brand{font:600 25px/1 var(--en-d);letter-spacing:.02em}
-.lang{background:transparent;border:1px solid rgba(247,239,232,.4);color:#F7EFE8;border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer;font-weight:600;font-size:14px}
+.lang{background:rgba(254,248,243,.6);border:1px solid rgba(59,46,34,.25);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer;font-weight:600;font-size:14px}
 h1{font:700 clamp(30px,8vw,46px)/1.2 var(--ar-d);margin:28px 0 8px;text-wrap:balance}
 [lang=en] h1{font:600 clamp(34px,9vw,54px)/1.05 var(--en-d)}
-.lead{color:#E3D4C7;margin:0;max-width:38ch}
+.lead{color:#5E5040;margin:0;max-width:38ch}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{border:1px solid rgba(247,239,232,.22);border-radius:999px;padding:5px 12px;font-size:13px;color:#EFE3D8}
-.chip b{color:var(--gold);font-weight:600}
+.chip{border:1px solid rgba(59,46,34,.2);background:rgba(254,248,243,.5);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--ink)}
+.chip b{color:#8A6E45;font-weight:600}
 
 main{padding-top:8px}
 section{padding-block:22px 2px}
@@ -231,8 +231,8 @@ footer{color:var(--soft);font-size:12px;padding-block:28px 8px;text-align:center
   </div>
 </div>
 
-<script src="salon.js?v=20261203"></script>
-<script src="api.js?v=20261203"></script>
+<script src="salon.js?v=20261203c"></script>
+<script src="api.js?v=20261203c"></script>
 <script>
 const S = window.SALON, $ = id => document.getElementById(id);
 const T = {
@@ -301,7 +301,7 @@ function render() {
   $('ribbon').textContent = t.ribbon; $('nm').placeholder = t.nmPh; $('ph').placeholder = t.phPh;
   $('confirm').textContent = busy ? t.confirming : t.confirm;
   $('chips').innerHTML = `<span class="chip"><b>${S.rating.value} ★</b> ${S.rating.count} ${t.reviews}</span><span class="chip">${esc(S.area[L])}</span>`;
-  $('info').innerHTML = `<div><b>${t.hours}</b>${hoursText()}</div><div><b>${t.where}</b>${esc((S.address || S.area)[L])}${S.map ? `<br><a class="maplink" href="${esc(S.map)}" target="_blank" rel="noopener">${t.map} ↗</a>` : ''}</div>`;
+  $('info').innerHTML = `<div><b>${t.hours}</b>${hoursText()}</div><div><b>${t.where}</b>${esc((S.address || S.area)[L])}${S.map ? `<br><a class="maplink" href="${esc(S.map)}" target="_blank" rel="noopener">${t.map} ↗</a>` : ''}${S.instagram ? `<br><a class="maplink" href="${esc(S.instagram)}" target="_blank" rel="noopener">Instagram @${esc(S.instagram.replace(/\/$/, '').split('/').pop())} ↗</a>` : ''}</div>`;
   $('foot').textContent = t.foot;
 
   const cats = S.categories.filter(c => S.services.some(s => s.cat === c.id));

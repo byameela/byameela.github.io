@@ -11,18 +11,18 @@ window.SALON = {
   tz: 'Asia/Kuwait',
   slotStep: 30, minNotice: 30, maxDays: 21,
 
-  name: { ar: 'باي أميلة', en: 'By Ameela' },        // TODO confirm Arabic spelling
+  name: { ar: 'باي أميلا', en: 'By Ameela' },        // spelling confirmed by owner 3 Dec
   tagline: { ar: 'صالون تجميل نسائي', en: 'Ladies beauty salon' },
   area: { ar: 'بنيد القار، الكويت', en: 'Bneid Al-Gar, Kuwait' },
   address: { ar: 'بنيد القار، قطعة 1، شارع 80، بناية أمان، الدور الأول، رقم 2',
              en: 'Bneid Al-Gar, Block 1, Street 80, Aman Building, 1st floor, No. 2' },
   map: 'https://www.google.com/maps/search/?api=1&query=By%20Ameela%20beauty%20salon&query_place_id=ChIJje2aU3d3zz8RnY1xNtjcJpY',
   rating: { value: 4.8, count: 212 },
-  instagram: '',                                       // TODO
+  instagram: 'https://www.instagram.com/byameelabs',  // @byameelabs
   whatsapp: '',                                        // TODO reception number, e.g. '9656xxxxxxx'. Empty = WhatsApp asks whom to send to
-  logo: '',                                            // TODO path or data: URI
-  colors: { ground: '#F8F4EF', paper: '#FFFFFF', ink: '#2F2723', soft: '#7E7067',
-            line: '#E9E0D7', accent: '#8B6F5E', deep: '#3B2F29', gold: '#B89B72' },
+  logo: 'logo.png',                                    // from their Instagram profile
+  colors: { ground: '#F4ECE2', paper: '#FEF8F3', ink: '#3B2E22', soft: '#86786A',
+            line: '#E6D8C6', accent: '#8A6E45', deep: '#3B2E22', gold: '#A48A64' },  // taken from their logo and posts
 
   // 0 = Sunday … 6 = Saturday. From Google Maps: Mon–Sat 10am–8pm, Sunday closed.
   hours: { 1: ['10:00', '20:00'], 2: ['10:00', '20:00'], 3: ['10:00', '20:00'],
