@@ -12,14 +12,17 @@ window.SALON = {
   slotStep: 30, minNotice: 30, maxDays: 21,
 
   name: { ar: 'باي أميلا', en: 'By Ameela' },        // spelling confirmed by owner 3 Dec
-  tagline: { ar: 'صالون تجميل نسائي', en: 'Ladies beauty salon' },
+  tagline: { ar: 'صالون شعر وتجميل', en: 'Premium hair & beauty salon' },
   area: { ar: 'بنيد القار، الكويت', en: 'Bneid Al-Gar, Kuwait' },
   address: { ar: 'بنيد القار، قطعة 1، شارع 80، بناية أمان، الدور الأول، رقم 2',
              en: 'Bneid Al-Gar, Block 1, Street 80, Aman Building, 1st floor, No. 2' },
-  map: 'https://www.google.com/maps/search/?api=1&query=By%20Ameela%20beauty%20salon&query_place_id=ChIJje2aU3d3zz8RnY1xNtjcJpY',
+  map: 'https://maps.app.goo.gl/aHpE49qtYHQTtUtZ9',
   rating: { value: 4.8, count: 212 },
   instagram: 'https://www.instagram.com/byameelabs',  // @byameelabs
-  whatsapp: '',                                        // TODO reception number, e.g. '9656xxxxxxx'. Empty = WhatsApp asks whom to send to
+  tiktok: 'https://www.tiktok.com/@byameelas',
+  email: 'byameelas@gmail.com',
+  licence: '2025/5182',                                // رقم الترخيص (from their Instagram bio)
+  whatsapp: '96556548998',                             // "Book your visit – 5654-8998" (Instagram bio)
   logo: 'logo.png',                                    // from their Instagram profile
   colors: { ground: '#F4ECE2', paper: '#FEF8F3', ink: '#3B2E22', soft: '#86786A',
             line: '#E6D8C6', accent: '#8A6E45', deep: '#3B2E22', gold: '#A48A64' },  // taken from their logo and posts
