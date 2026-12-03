@@ -25,7 +25,8 @@ window.SALON = {
   whatsapp: '96556548998',                             // "Book your visit – 5654-8998" (Instagram bio)
   logo: 'logo.png',                                    // from their Instagram profile
   colors: { ground: '#F4ECE2', paper: '#FEF8F3', ink: '#3B2E22', soft: '#86786A',
-            line: '#E6D8C6', accent: '#8A6E45', deep: '#3B2E22', gold: '#A48A64' },  // taken from their logo and posts
+            line: '#E6D8C6', accent: '#8A6E45', deep: '#3B2E22', gold: '#A48A64',
+            hero1: '#EADDCB', hero2: '#DDCBB3' },  // taken from their logo and posts
 
   // 0 = Sunday … 6 = Saturday. From Google Maps: Mon–Sat 10am–8pm, Sunday closed.
   hours: { 1: ['10:00', '20:00'], 2: ['10:00', '20:00'], 3: ['10:00', '20:00'],
